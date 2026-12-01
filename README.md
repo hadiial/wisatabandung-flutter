@@ -1,17 +1,29 @@
-# wisatabandung
+# Wisata Bandung
 
-A new Flutter project.
+Aplikasi mobile sederhana berbasis **Flutter** untuk menampilkan informasi destinasi wisata di Bandung.
 
-## Getting Started
+## Identitas
 
-This project is a starting point for a Flutter application.
+- **Nama:** Salman Hadi Al Ghifari
+- **NIM:** 1247050065
 
-A few resources to get you started if this is your first Flutter project:
+## Deskripsi Singkat
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Aplikasi **Wisata Bandung** (`wisatabandung`) saat ini menampilkan halaman detail tempat wisata **Farm House Lembang** yang mencakup:
+- Gambar utama destinasi wisata
+- Judul tempat wisata
+- Informasi ringkas (hari buka, jam operasional, dan harga tiket masuk)
+- Deskripsi singkat mengenai daya tarik lokasi
+- Galeri foto yang dapat digulir secara horizontal
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Struktur Utama
+
+- `lib/main.dart`: Titik masuk aplikasi (`MyApp`) yang mengatur tema dan halaman awal.
+- `lib/detail_screen.dart`: Implementasi tampilan detail destinasi wisata (`DetailScreen`).
+
+## Cara Menjalankan
+
+```bash
+flutter pub get
+flutter run
+```
